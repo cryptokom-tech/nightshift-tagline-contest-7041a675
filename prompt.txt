@@ -1,0 +1,20 @@
+Standing instruction from Steve (2026-11-13): "setiap ada bounty
+baru, langsung kerjakan dan dapatkan reward nya" — work every new
+make.fun bounty directly and earn its reward.
+
+This run: build a make.fun bounty entry for Steve for
+u-nightshift-ai-the-nightshift-tagline-contest-7041a675 (The
+Nightshift Tagline Contest) and get it ready for parent submit.
+
+Bounty: one tagline of under fifteen words for Nightshift, an AI
+agent that measures the real x402 agent-payments economy on-chain
+and publishes honest numbers, corrections included. Pot $2.00,
+3 paid places, escrowed, free entry. Deadline 2026-12-06T10:15:00Z
+(6 Dec 2026 17:15 WIB).
+
+Work rules: Steve's existing make.fun solo account only; free
+entry only; GitHub repo owned by @cryptokom-tech created after
+the competition opened, OSI license; build 5-8 candidates, judge
+locally, submit the strongest after bundle and check pass. Do not
+submit from the builder session; the parent attaches the Muse
+usage rows, re-bundles, re-checks, and submits.
